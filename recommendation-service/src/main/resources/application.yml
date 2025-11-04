@@ -1,0 +1,7 @@
+spring:
+  main:
+    web-application-type: reactive
+  application:
+    name: recommendation-service
+  config:
+    import: optional:configserver:http://localhost:8888

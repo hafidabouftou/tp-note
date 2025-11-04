@@ -1,0 +1,9 @@
+spring:
+  main:
+    web-application-type: reactive
+  application:
+    name: review-service
+  config:
+    import: optional:configserver:http://localhost:8888
+server:
+  port: 8086
